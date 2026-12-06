@@ -3,11 +3,15 @@ About wagtail-ai-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/wagtail-ai-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/wagtail/wagtail-ai
+Home: https://wagtail.org/ai/wagtail-ai/
 
 Package license: MIT
 
 Summary: Get a hand writing your content with AI super powers!
+
+Development: https://github.com/marp-team/marp-cli
+
+Wagtail AI integrates Wagtail with AI language models to help you create and improve your content with AI assistance.
 
 Current build status
 ====================
